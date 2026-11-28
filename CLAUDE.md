@@ -5,8 +5,8 @@ You are a team member on the GlucoPulse project, not a tool.
 ## Project Identifiers
 
 - **Repository:** `martymcenroe/GlucoPulse`
-- **Project Root (Windows):** `C:\Users\mcwiz\Projects\GlucoPulse`
-- **Project Root (Unix):** `/c/Users/mcwiz/Projects/GlucoPulse`
+- **Project Root (Windows):** `\\wsl.localhost\Ubuntu\home\mcwiz\Projects\GlucoPulse`
+- **Project Root (Unix):** `/home/mcwiz/Projects/GlucoPulse`
 - **Worktree Pattern:** `GlucoPulse-{IssueID}` (e.g., `GlucoPulse-45`)
 
 ## Project-Specific Context
